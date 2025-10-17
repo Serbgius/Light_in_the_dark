@@ -1,0 +1,656 @@
+fileFormatVersion: 2
+guid: d94e0dad6e3dfb744bd9232ae097ceac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5581889884839127787
+    second: DeerDie_0
+  - first:
+      213: -5151630638387455809
+    second: DeerDie_1
+  - first:
+      213: -7658238696412384928
+    second: DeerDie_2
+  - first:
+      213: 5411755701469045727
+    second: DeerDie_3
+  - first:
+      213: -336318217922660567
+    second: DeerDie_4
+  - first:
+      213: 3200151824548428602
+    second: DeerDie_5
+  - first:
+      213: -6387737118070965512
+    second: DeerDie_6
+  - first:
+      213: -5492051386873314272
+    second: DeerDie_7
+  - first:
+      213: -6861320808269427284
+    second: DeerDie_8
+  - first:
+      213: -9090452070348508901
+    second: DeerDie_9
+  - first:
+      213: 8389704650906570436
+    second: DeerDie_10
+  - first:
+      213: 8823958468665253192
+    second: DeerDie_11
+  - first:
+      213: -990489462652656734
+    second: DeerDie_12
+  - first:
+      213: -797501344312019419
+    second: DeerDie_13
+  - first:
+      213: -1014692368333166935
+    second: DeerDie_14
+  - first:
+      213: 3809236949963723746
+    second: DeerDie_15
+  - first:
+      213: 7894221913069847343
+    second: DeerDie_16
+  - first:
+      213: -6454357922329968052
+    second: DeerDie_17
+  - first:
+      213: 5640418097757730727
+    second: DeerDie_18
+  - first:
+      213: -8028008241080899185
+    second: DeerDie_19
+  - first:
+      213: -9210291027151114865
+    second: DeerDie_20
+  - first:
+      213: 2393159812647611903
+    second: DeerDie_21
+  - first:
+      213: 8968910119051457669
+    second: DeerDie_22
+  - first:
+      213: -2216789072368057343
+    second: DeerDie_23
+  - first:
+      213: -8415458850748974164
+    second: DeerDie_24
+  - first:
+      213: -4478500030448807797
+    second: DeerDie_25
+  - first:
+      213: 6905344253174856481
+    second: DeerDie_26
+  - first:
+      213: -3236217911968281040
+    second: DeerDie_27
+  - first:
+      213: 8677791422735011960
+    second: DeerDie_28
+  - first:
+      213: 3709964784129596346
+    second: DeerDie_29
+  - first:
+      213: -5240240191539838934
+    second: DeerDie_30
+  - first:
+      213: -4626162871246727962
+    second: DeerDie_31
+  - first:
+      213: -3869073431831426454
+    second: DeerDie_32
+  - first:
+      213: 2651608931631324390
+    second: DeerDie_33
+  - first:
+      213: 4929274725776515057
+    second: DeerDie_34
+  - first:
+      213: -1680243742929687861
+    second: DeerDie_35
+  - first:
+      213: 3822819942802177974
+    second: DeerDie_36
+  - first:
+      213: 252494814099308630
+    second: DeerDie_37
+  - first:
+      213: -1192011007744619960
+    second: DeerDie_38
+  - first:
+      213: -2361797249846959969
+    second: DeerDie_39
+  - first:
+      213: 7978735225585821500
+    second: DeerDie_40
+  - first:
+      213: -5446916550450688459
+    second: DeerDie_41
+  - first:
+      213: 1091293145425619986
+    second: DeerDie_42
+  - first:
+      213: 581629161810953392
+    second: DeerDie_43
+  - first:
+      213: 1462119196194716740
+    second: DeerDie_44
+  - first:
+      213: -2650810064420406628
+    second: DeerDie_45
+  - first:
+      213: 8374417058534335055
+    second: DeerDie_46
+  - first:
+      213: -5862421144897311520
+    second: DeerDie_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DeerDie_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 36
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaae21b64bd67d40800000000000000
+      internalID: 5581889884839127787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 3
+        width: 28
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb895e89a3bb188b0800000000000000
+      internalID: -5151630638387455809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_2
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2
+        width: 31
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061703f0b7878b590800000000000000
+      internalID: -7658238696412384928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_3
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2
+        width: 33
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3e145432b6a1b40800000000000000
+      internalID: 5411755701469045727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_10
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 38
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce8abfede73e6470800000000000000
+      internalID: 8389704650906570436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_18
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 41
+        height: 14
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7b88d206ac64e40800000000000000
+      internalID: 5640418097757730727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_24
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 46
+        height: 7
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabb03323c8463b80800000000000000
+      internalID: -8415458850748974164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_27
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 45
+        height: 8
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ecf5d84f4a613d0800000000000000
+      internalID: -3236217911968281040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_31
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 0
+        width: 42
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4dc3a01619ccfb0800000000000000
+      internalID: -4626162871246727962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_35
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 42
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca6a96d7339ea8e0800000000000000
+      internalID: -1680243742929687861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_39
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 0
+        width: 41
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90a0632ae5393fd0800000000000000
+      internalID: -2361797249846959969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_42
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 0
+        width: 40
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ca9e6755d052f00800000000000000
+      internalID: 1091293145425619986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_45
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 0
+        width: 39
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af03f7a4e663bd0800000000000000
+      internalID: -2650810064420406628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerDie_46
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 0
+        width: 19
+        height: 6
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4229e6f1f7e73470800000000000000
+      internalID: 8374417058534335055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0877e97d27c8c3740875546a71db7a77
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DeerDie_0: 5581889884839127787
+      DeerDie_1: -5151630638387455809
+      DeerDie_10: 8389704650906570436
+      DeerDie_11: 8823958468665253192
+      DeerDie_12: -990489462652656734
+      DeerDie_13: -797501344312019419
+      DeerDie_14: -1014692368333166935
+      DeerDie_15: 3809236949963723746
+      DeerDie_16: 7894221913069847343
+      DeerDie_17: -6454357922329968052
+      DeerDie_18: 5640418097757730727
+      DeerDie_19: -8028008241080899185
+      DeerDie_2: -7658238696412384928
+      DeerDie_20: -9210291027151114865
+      DeerDie_21: 2393159812647611903
+      DeerDie_22: 8968910119051457669
+      DeerDie_23: -2216789072368057343
+      DeerDie_24: -8415458850748974164
+      DeerDie_25: -4478500030448807797
+      DeerDie_26: 6905344253174856481
+      DeerDie_27: -3236217911968281040
+      DeerDie_28: 8677791422735011960
+      DeerDie_29: 3709964784129596346
+      DeerDie_3: 5411755701469045727
+      DeerDie_30: -5240240191539838934
+      DeerDie_31: -4626162871246727962
+      DeerDie_32: -3869073431831426454
+      DeerDie_33: 2651608931631324390
+      DeerDie_34: 4929274725776515057
+      DeerDie_35: -1680243742929687861
+      DeerDie_36: 3822819942802177974
+      DeerDie_37: 252494814099308630
+      DeerDie_38: -1192011007744619960
+      DeerDie_39: -2361797249846959969
+      DeerDie_4: -336318217922660567
+      DeerDie_40: 7978735225585821500
+      DeerDie_41: -5446916550450688459
+      DeerDie_42: 1091293145425619986
+      DeerDie_43: 581629161810953392
+      DeerDie_44: 1462119196194716740
+      DeerDie_45: -2650810064420406628
+      DeerDie_46: 8374417058534335055
+      DeerDie_47: -5862421144897311520
+      DeerDie_5: 3200151824548428602
+      DeerDie_6: -6387737118070965512
+      DeerDie_7: -5492051386873314272
+      DeerDie_8: -6861320808269427284
+      DeerDie_9: -9090452070348508901
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

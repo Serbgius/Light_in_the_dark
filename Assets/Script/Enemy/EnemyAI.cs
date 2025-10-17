@@ -1,0 +1,259 @@
+using UnityEngine;
+using UnityEngine.AI;
+using KnightAdventure.Utils;
+using System;
+
+public class EnemyAI : MonoBehaviour
+{
+    [SerializeField] private State _startingState;
+    [SerializeField] private float _roamingDistanceMax = 7f;
+    [SerializeField] private float _roamimgDistanceMin = 3f;
+    [SerializeField] private float _roamimgTimerMax = 2f;
+
+    [SerializeField] private bool _isChasingEnemy = false;
+    [SerializeField] private float _chasingDistance = 4f;
+    [SerializeField] private float _chasingSpeedMultiplier = 2f;
+
+    [SerializeField] private bool _isAttackingEnemy = false;
+    [SerializeField] private float _attackingDistance = 2f;
+    [SerializeField] private float _attackRate = 2f;
+    private float _nextAttackTime = 0f;
+
+    private NavMeshAgent _navMeshAgent;
+    private State _currentState;
+    private float _roamingTimer;
+    private Vector3 _roamPosition;
+    private Vector3 _startingPosition;
+
+    private float _roamingSpeed;
+    private float _chasingSpeed;
+
+    private float _nextCheckDirectionTime = 0f;
+    private float _checkDirectionDuration = 0.1f;
+    private Vector3 _lastPosition;
+
+    // Добавляем поддержку звуков
+    [SerializeField] private AudioClip[] sounds; // 0: Walk, 1: Attack, 2: Hit, 3: Death
+    private AudioSource audioSource;
+    private float lastStepTime = 0f; // Таймер для звука шагов
+    private const float stepInterval = 0.5f; // Интервал между шагами
+
+    public event EventHandler OnEnemyAttack;
+
+    private void Awake()
+    {
+        _navMeshAgent = GetComponent<NavMeshAgent>();
+        _navMeshAgent.updateRotation = false;
+        _navMeshAgent.updateUpAxis = false;
+        _currentState = _startingState;
+
+        _roamingSpeed = _navMeshAgent.speed;
+        _chasingSpeed = _navMeshAgent.speed * _chasingSpeedMultiplier;
+
+        // Инициализация AudioSource
+        audioSource = gameObject.AddComponent<AudioSource>();
+    }
+
+    private void Update()
+    {
+        StateHandler();
+        MovementDirectionHandler();
+        PlayWalkSoundIfMoving(); // Проверка и проигрывание звука ходьбы
+    }
+
+    public void SetDeathState()
+    {
+        _navMeshAgent.ResetPath();
+        _currentState = State.Death;
+    }
+
+    public float GetRoamingAnimationSpeed()
+    {
+        return _navMeshAgent.speed / _roamingSpeed;
+    }
+
+    public bool IsRunning
+    {
+        get
+        {
+            if (_navMeshAgent.velocity == Vector3.zero)
+            {
+                return false;
+            }
+            else
+            {
+                return true;
+            }
+        }
+    }
+
+    private void StateHandler()
+    {
+        switch (_currentState)
+        {
+            case State.Roaming:
+                _roamingTimer -= Time.deltaTime;
+                if (_roamingTimer < 0)
+                {
+                    Roaming();
+                    _roamingTimer = _roamimgTimerMax;
+                }
+                CheckCurrentState();
+                break;
+            case State.Chasing:
+                ChasingTarget();
+                CheckCurrentState();
+                break;
+            case State.Attacking:
+                AttackingTarget();
+                CheckCurrentState();
+                break;
+            case State.Death:
+                break;
+            default:
+            case State.Idle:
+                break;
+        }
+    }
+
+    private void ChasingTarget()
+    {
+        _navMeshAgent.SetDestination(Player.Instance.transform.position);
+    }
+
+    private enum State
+    {
+        Idle,
+        Roaming,
+        Chasing,
+        Attacking,
+        Death
+    }
+
+    private void CheckCurrentState()
+    {
+        float distanceToPlayer = Vector3.Distance(transform.position, Player.Instance.transform.position);
+        State newState = State.Roaming;
+
+        if (_isChasingEnemy)
+        {
+            if (distanceToPlayer <= _chasingDistance)
+            {
+                newState = State.Chasing;
+            }
+        }
+
+        if (_isAttackingEnemy)
+        {
+            if (distanceToPlayer <= _attackingDistance)
+            {
+                newState = State.Attacking;
+            }
+        }
+
+        if (newState != _currentState)
+        {
+            if (newState == State.Chasing)
+            {
+                _navMeshAgent.ResetPath();
+                _navMeshAgent.speed = _chasingSpeed;
+            }
+            else if (newState == State.Roaming)
+            {
+                _roamingTimer = 0f;
+                _navMeshAgent.speed = _roamingSpeed;
+            }
+            else if (newState == State.Attacking)
+            {
+                _navMeshAgent.ResetPath();
+            }
+
+            _currentState = newState;
+        }
+    }
+
+    private void AttackingTarget()
+    {
+        if (Time.time > _nextAttackTime)
+        {
+            OnEnemyAttack?.Invoke(this, EventArgs.Empty);
+            _nextAttackTime = Time.time + _attackRate;
+        }
+    }
+
+    private void MovementDirectionHandler()
+    {
+        if (Time.time > _nextCheckDirectionTime)
+        {
+            if (IsRunning)
+            {
+                ChangeFacingDirection(_lastPosition, transform.position);
+            }
+            else if (_currentState == State.Attacking)
+            {
+                ChangeFacingDirection(transform.position, Player.Instance.transform.position);
+            }
+
+            _lastPosition = transform.position;
+            _nextCheckDirectionTime = Time.time + _checkDirectionDuration;
+        }
+    }
+
+    private void Roaming()
+    {
+        _startingPosition = transform.position;
+        _roamPosition = GetRoamingPosition();
+        _navMeshAgent.SetDestination(_roamPosition);
+    }
+
+    private Vector3 GetRoamingPosition()
+    {
+        return _startingPosition + Utils.GetRandomDir() * UnityEngine.Random.Range(_roamimgDistanceMin, _roamingDistanceMax);
+    }
+
+    private void ChangeFacingDirection(Vector3 sourcePosition, Vector3 targetPosition)
+    {
+        if (sourcePosition.x > targetPosition.x)
+        {
+            transform.rotation = Quaternion.Euler(0, -180, 0);
+        }
+        else
+        {
+            transform.rotation = Quaternion.Euler(0, 0, 0);
+        }
+    }
+
+    // Методы для проигрывания звуков
+    private void PlayWalkSoundIfMoving()
+    {
+        if (IsRunning && Time.time - lastStepTime >= stepInterval && audioSource != null && sounds != null && sounds.Length > 0)
+        {
+            audioSource.PlayOneShot(sounds[0]); // Звук ходьбы
+            lastStepTime = Time.time;
+        }
+    }
+
+    public void PlayAttackSound()
+    {
+        if (audioSource != null && sounds != null && sounds.Length > 1)
+        {
+            audioSource.PlayOneShot(sounds[2]); // Звук атаки
+        }
+    }
+
+    public void PlayHitSound()
+    {
+        if (audioSource != null && sounds != null && sounds.Length > 2)
+        {
+            audioSource.PlayOneShot(sounds[1]); // Звук получения урона
+        }
+    }
+
+    public void PlayDeathSound()
+    {
+        if (audioSource != null && sounds != null && sounds.Length > 3)
+        {
+            audioSource.PlayOneShot(sounds[3]); // Звук смерти
+        }
+    }
+}

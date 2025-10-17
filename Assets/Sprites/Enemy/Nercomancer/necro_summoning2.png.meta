@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: e3d2ea3fcfeb7ba44aec2e335d35e74d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5366149425461435477
+    second: necro_summoning2_0
+  - first:
+      213: 5146548240468473216
+    second: necro_summoning2_1
+  - first:
+      213: 8622551193775928162
+    second: necro_summoning2_2
+  - first:
+      213: -4507337061293768212
+    second: necro_summoning2_3
+  - first:
+      213: -5274747303420280842
+    second: necro_summoning2_4
+  - first:
+      213: -1328246191984950975
+    second: necro_summoning2_5
+  - first:
+      213: -8796981716681992186
+    second: necro_summoning2_6
+  - first:
+      213: -8199110329150554252
+    second: necro_summoning2_7
+  - first:
+      213: 3312853045647395919
+    second: necro_summoning2_8
+  - first:
+      213: -7678717185795725005
+    second: necro_summoning2_9
+  - first:
+      213: -1411892206278200790
+    second: necro_summoning2_10
+  - first:
+      213: -3941226889437883770
+    second: necro_summoning2_11
+  - first:
+      213: 6369680187030854862
+    second: necro_summoning2_12
+  - first:
+      213: -4163540136176148283
+    second: necro_summoning2_13
+  - first:
+      213: -7144281559110794186
+    second: necro_summoning2_14
+  - first:
+      213: 5648648936434168543
+    second: necro_summoning2_15
+  - first:
+      213: -6266046336126583018
+    second: necro_summoning2_16
+  - first:
+      213: 5929678322349878671
+    second: necro_summoning2_17
+  - first:
+      213: 5289416295742875122
+    second: necro_summoning2_18
+  - first:
+      213: -5843687860481759909
+    second: necro_summoning2_19
+  - first:
+      213: -4670246877198688275
+    second: necro_summoning2_20
+  - first:
+      213: 3572833136649484022
+    second: necro_summoning2_21
+  - first:
+      213: 4508081676861758126
+    second: necro_summoning2_22
+  - first:
+      213: 1619607784697695317
+    second: necro_summoning2_23
+  - first:
+      213: 5180866414041290920
+    second: necro_summoning2_24
+  - first:
+      213: -2955613871547082330
+    second: necro_summoning2_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: necro_summoning2_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 43
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085f88c6b563c6740800000000000000
+      internalID: 5146548240468473216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_3
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1c1aad2d8b271c0800000000000000
+      internalID: -4507337061293768212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141c870302f119de0800000000000000
+      internalID: -1328246191984950975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_7
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fbebca898e63e80800000000000000
+      internalID: -8199110329150554252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_9
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33965f13767bf6590800000000000000
+      internalID: -7678717185795725005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_11
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68256db8603fd49c0800000000000000
+      internalID: -3941226889437883770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_13
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 43
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0a3273e422836c0800000000000000
+      internalID: -4163540136176148283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_15
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2fb05a748046e40800000000000000
+      internalID: 5648648936434168543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_17
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8daff374037a4250800000000000000
+      internalID: 5929678322349878671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_19
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55e8b12adc07eea0800000000000000
+      internalID: -5843687860481759909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_21
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6bcbfdec0459130800000000000000
+      internalID: 3572833136649484022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_23
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c0d5af2b00a7610800000000000000
+      internalID: 1619607784697695317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_summoning2_25
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 0
+        width: 43
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a91835e7dc8bf6d0800000000000000
+      internalID: -2955613871547082330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 26500291918551a4fbd8b6c11d75e8f2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      necro_summoning2_0: 5366149425461435477
+      necro_summoning2_1: 5146548240468473216
+      necro_summoning2_10: -1411892206278200790
+      necro_summoning2_11: -3941226889437883770
+      necro_summoning2_12: 6369680187030854862
+      necro_summoning2_13: -4163540136176148283
+      necro_summoning2_14: -7144281559110794186
+      necro_summoning2_15: 5648648936434168543
+      necro_summoning2_16: -6266046336126583018
+      necro_summoning2_17: 5929678322349878671
+      necro_summoning2_18: 5289416295742875122
+      necro_summoning2_19: -5843687860481759909
+      necro_summoning2_2: 8622551193775928162
+      necro_summoning2_20: -4670246877198688275
+      necro_summoning2_21: 3572833136649484022
+      necro_summoning2_22: 4508081676861758126
+      necro_summoning2_23: 1619607784697695317
+      necro_summoning2_24: 5180866414041290920
+      necro_summoning2_25: -2955613871547082330
+      necro_summoning2_3: -4507337061293768212
+      necro_summoning2_4: -5274747303420280842
+      necro_summoning2_5: -1328246191984950975
+      necro_summoning2_6: -8796981716681992186
+      necro_summoning2_7: -8199110329150554252
+      necro_summoning2_8: 3312853045647395919
+      necro_summoning2_9: -7678717185795725005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

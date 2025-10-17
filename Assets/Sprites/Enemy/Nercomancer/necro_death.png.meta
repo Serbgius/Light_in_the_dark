@@ -1,0 +1,474 @@
+fileFormatVersion: 2
+guid: dd0830f951ef8a3458b846e5c707f283
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2857307469508845176
+    second: necro_death_0
+  - first:
+      213: -5680940880864970960
+    second: necro_death_1
+  - first:
+      213: -5772905214447417098
+    second: necro_death_2
+  - first:
+      213: 2978999080886282572
+    second: necro_death_3
+  - first:
+      213: 4714934711320457309
+    second: necro_death_4
+  - first:
+      213: -5738033827298853472
+    second: necro_death_5
+  - first:
+      213: -9101638778494255204
+    second: necro_death_6
+  - first:
+      213: -6209840262193345321
+    second: necro_death_7
+  - first:
+      213: 8557610414265273256
+    second: necro_death_8
+  - first:
+      213: 675884078599574685
+    second: necro_death_9
+  - first:
+      213: 6629100514114200749
+    second: necro_death_10
+  - first:
+      213: 8306940226380093141
+    second: necro_death_11
+  - first:
+      213: -6440339580393229035
+    second: necro_death_12
+  - first:
+      213: -2859225411537083998
+    second: necro_death_13
+  - first:
+      213: 1188098656476023415
+    second: necro_death_14
+  - first:
+      213: 1071086204275774713
+    second: necro_death_15
+  - first:
+      213: -4865690125938314788
+    second: necro_death_16
+  - first:
+      213: -8353922956431780334
+    second: necro_death_17
+  - first:
+      213: -125133337236669649
+    second: necro_death_18
+  - first:
+      213: -1610673715541230034
+    second: necro_death_19
+  - first:
+      213: 2479334740475040368
+    second: necro_death_20
+  - first:
+      213: 4906572556055646417
+    second: necro_death_21
+  - first:
+      213: 3262163178789377750
+    second: necro_death_22
+  - first:
+      213: 64637598938943220
+    second: necro_death_23
+  - first:
+      213: -222836670078320375
+    second: necro_death_24
+  - first:
+      213: 1275495882773114877
+    second: necro_death_25
+  - first:
+      213: -792127113306605602
+    second: necro_death_26
+  - first:
+      213: -9141971633820320860
+    second: necro_death_27
+  - first:
+      213: -1824262601736325917
+    second: necro_death_28
+  - first:
+      213: 2460518606709135119
+    second: necro_death_29
+  - first:
+      213: 5695852594988449756
+    second: necro_death_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: necro_death_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 5
+        width: 42
+        height: 77
+      alignment: 9
+      pivot: {x: 0.52, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881ead1cefdc858d0800000000000000
+      internalID: -2857307469508845176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_8
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 5
+        width: 59
+        height: 77
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0377c062e5e3921b0800000000000000
+      internalID: -5680940880864970960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_1
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 5
+        width: 46
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f88cda2b4582efa0800000000000000
+      internalID: -5772905214447417098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_2
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 5
+        width: 48
+        height: 77
+      alignment: 9
+      pivot: {x: 0.48, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d503a6f9320de6140800000000000000
+      internalID: 4714934711320457309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_3
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 5
+        width: 50
+        height: 77
+      alignment: 9
+      pivot: {x: 0.48, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ffde5e0cb70b180800000000000000
+      internalID: -9101638778494255204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 5
+        width: 53
+        height: 77
+      alignment: 9
+      pivot: {x: 0.48, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab0774e45db2c670800000000000000
+      internalID: 8557610414265273256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_5
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 5
+        width: 46
+        height: 77
+      alignment: 9
+      pivot: {x: 0.53, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4e22c8bcb4ffb50800000000000000
+      internalID: 6629100514114200749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_6
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 5
+        width: 52
+        height: 77
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e3b181accb5a9e0800000000000000
+      internalID: -1610673715541230034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_death_7
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 5
+        width: 55
+        height: 77
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9010d0daa3358ecf0800000000000000
+      internalID: -222836670078320375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1e38e5ef1337f9c408e006a9e05bcd4c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      5necro_death_10: 6629100514114200749
+      necro_death_0: -2857307469508845176
+      necro_death_1: -5772905214447417098
+      necro_death_12: -6440339580393229035
+      necro_death_13: -2859225411537083998
+      necro_death_14: 1188098656476023415
+      necro_death_15: 1071086204275774713
+      necro_death_16: -4865690125938314788
+      necro_death_17: -8353922956431780334
+      necro_death_18: -125133337236669649
+      necro_death_2: 4714934711320457309
+      necro_death_20: 2479334740475040368
+      necro_death_21: 4906572556055646417
+      necro_death_22: 3262163178789377750
+      necro_death_25: 1275495882773114877
+      necro_death_26: -792127113306605602
+      necro_death_27: -9141971633820320860
+      necro_death_28: -1824262601736325917
+      necro_death_29: 2460518606709135119
+      necro_death_3: -9101638778494255204
+      necro_death_30: 5695852594988449756
+      necro_death_4: 8557610414265273256
+      necro_death_5: 6629100514114200749
+      necro_death_6: -1610673715541230034
+      necro_death_7: -222836670078320375
+      necro_death_8: -5680940880864970960
+      necro_death_9: 675884078599574685
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

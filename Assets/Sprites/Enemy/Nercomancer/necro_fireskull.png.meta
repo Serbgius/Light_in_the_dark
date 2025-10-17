@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 2a212543fab213b439af01caff92141b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7770208936335510830
+    second: necro_fireskull_0
+  - first:
+      213: 7459195498358978971
+    second: necro_fireskull_1
+  - first:
+      213: 6569951865135942618
+    second: necro_fireskull_2
+  - first:
+      213: -7529732565433594223
+    second: necro_fireskull_3
+  - first:
+      213: -8234274581506774762
+    second: necro_fireskull_4
+  - first:
+      213: -6089012954896730133
+    second: necro_fireskull_5
+  - first:
+      213: -2074100553649034974
+    second: necro_fireskull_6
+  - first:
+      213: -2014521899226873223
+    second: necro_fireskull_7
+  - first:
+      213: -7944642793142748045
+    second: necro_fireskull_8
+  - first:
+      213: 2166829018523583766
+    second: necro_fireskull_9
+  - first:
+      213: 7251951007548637731
+    second: necro_fireskull_10
+  - first:
+      213: 8891771383796685536
+    second: necro_fireskull_11
+  - first:
+      213: -1741272069507844338
+    second: necro_fireskull_12
+  - first:
+      213: 5522296412702624907
+    second: necro_fireskull_13
+  - first:
+      213: -6491802473071114222
+    second: necro_fireskull_14
+  - first:
+      213: -4867808465570711803
+    second: necro_fireskull_15
+  - first:
+      213: 2400286806089316342
+    second: necro_fireskull_16
+  - first:
+      213: -6300344693474756683
+    second: necro_fireskull_17
+  - first:
+      213: 3474722777896708166
+    second: necro_fireskull_18
+  - first:
+      213: 4721582440376434746
+    second: necro_fireskull_19
+  - first:
+      213: 8990097033709489107
+    second: necro_fireskull_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: necro_fireskull_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 3
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2f727042caa2490800000000000000
+      internalID: -7770208936335510830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 4
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9931e509c2648760800000000000000
+      internalID: 7459195498358978971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 5
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbc7d889682d2b50800000000000000
+      internalID: 6569951865135942618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_3
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 6
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ec3af3024018790800000000000000
+      internalID: -7529732565433594223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_4
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 8
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619a24a25eaf9bd80800000000000000
+      internalID: -8234274581506774762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_5
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 9
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7f0ae7afa7f7ba0800000000000000
+      internalID: -6089012954896730133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_6
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 42
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229ee4719805733e0800000000000000
+      internalID: -2074100553649034974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_7
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 10
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972465c810bfa04e0800000000000000
+      internalID: -2014521899226873223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_8
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 43
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cfb5fd875feb190800000000000000
+      internalID: -7944642793142748045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_9
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 9
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6154b12138f121e10800000000000000
+      internalID: 2166829018523583766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 9
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3220975d40b14a460800000000000000
+      internalID: 7251951007548637731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_11
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 8
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea5f2386fae56b70800000000000000
+      internalID: 8891771383796685536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_12
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 7
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07fca74742c5d7e0800000000000000
+      internalID: -1741272069507844338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_13
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 6
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ccd87345323ac40800000000000000
+      internalID: 5522296412702624907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_14
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 5
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2180898bb0c78e5a0800000000000000
+      internalID: -6491802473071114222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_15
+      rect:
+        serializedVersion: 2
+        x: 2101
+        y: 4
+        width: 45
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507b407cdf1127cb0800000000000000
+      internalID: -4867808465570711803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_16
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 2
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7b20402288f4120800000000000000
+      internalID: 2400286806089316342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_17
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 1
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b77be6c1eda098a0800000000000000
+      internalID: -6300344693474756683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_18
+      rect:
+        serializedVersion: 2
+        x: 2585
+        y: 2
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648ed75e4f1b83030800000000000000
+      internalID: 3474722777896708166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a300c58a63e668140800000000000000
+      internalID: 4721582440376434746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: necro_fireskull_20
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 28
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db0c8ede9d33cc70800000000000000
+      internalID: 8990097033709489107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      necro_fireskull_0: -7770208936335510830
+      necro_fireskull_1: 7459195498358978971
+      necro_fireskull_10: 7251951007548637731
+      necro_fireskull_11: 8891771383796685536
+      necro_fireskull_12: -1741272069507844338
+      necro_fireskull_13: 5522296412702624907
+      necro_fireskull_14: -6491802473071114222
+      necro_fireskull_15: -4867808465570711803
+      necro_fireskull_16: 2400286806089316342
+      necro_fireskull_17: -6300344693474756683
+      necro_fireskull_18: 3474722777896708166
+      necro_fireskull_19: 4721582440376434746
+      necro_fireskull_2: 6569951865135942618
+      necro_fireskull_20: 8990097033709489107
+      necro_fireskull_3: -7529732565433594223
+      necro_fireskull_4: -8234274581506774762
+      necro_fireskull_5: -6089012954896730133
+      necro_fireskull_6: -2074100553649034974
+      necro_fireskull_7: -2014521899226873223
+      necro_fireskull_8: -7944642793142748045
+      necro_fireskull_9: 2166829018523583766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

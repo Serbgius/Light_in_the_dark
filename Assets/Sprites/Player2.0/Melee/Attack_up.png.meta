@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 7b6757d45a1176c48964b1134696fc66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2503465063974667770
+    second: Attack_up_0
+  - first:
+      213: -3034914253505474368
+    second: Attack_up_1
+  - first:
+      213: 8728460053748753988
+    second: Attack_up_2
+  - first:
+      213: 6969666550889402520
+    second: Attack_up_3
+  - first:
+      213: 1509059615038608861
+    second: Attack_up_4
+  - first:
+      213: -7382679662731211625
+    second: Attack_up_5
+  - first:
+      213: 7592601365657086794
+    second: Attack_up_6
+  - first:
+      213: -8479706757292568379
+    second: Attack_up_7
+  - first:
+      213: -6798309504129537569
+    second: Attack_up_8
+  - first:
+      213: 7471318365151817477
+    second: Attack_up_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Attack_up_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 5
+        width: 22
+        height: 28
+      alignment: 9
+      pivot: {x: 0.49999982, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af58fc536381eb220800000000000000
+      internalID: 2503465063974667770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 5
+        width: 22
+        height: 29
+      alignment: 9
+      pivot: {x: 0.49999964, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0590ce091d1e5d0800000000000000
+      internalID: -3034914253505474368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 5
+        width: 25
+        height: 35
+      alignment: 9
+      pivot: {x: 0.4999997, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a1eb6c28b12970800000000000000
+      internalID: 8728460053748753988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 5
+        width: 42
+        height: 31
+      alignment: 9
+      pivot: {x: 0.49999964, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8905fa81dca39b060800000000000000
+      internalID: 6969666550889402520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 5
+        width: 39
+        height: 23
+      alignment: 9
+      pivot: {x: 0.4999996, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5934b79b141f410800000000000000
+      internalID: 1509059615038608861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 5
+        width: 33
+        height: 24
+      alignment: 9
+      pivot: {x: 0.49999908, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cc76c36f37b8990800000000000000
+      internalID: -7382679662731211625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_6
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 5
+        width: 35
+        height: 24
+      alignment: 9
+      pivot: {x: 0.49999914, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4be229f6b65e5960800000000000000
+      internalID: 7592601365657086794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 5
+        width: 25
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0d814b1a7025a80800000000000000
+      internalID: -8479706757292568379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_8
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 5
+        width: 22
+        height: 30
+      alignment: 9
+      pivot: {x: 0.4999986, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd96235668d87a1a0800000000000000
+      internalID: -6798309504129537569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Attack_up_9
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 5
+        width: 23
+        height: 30
+      alignment: 9
+      pivot: {x: 0.49999735, y: 0.06907177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fe9b6e7747fa760800000000000000
+      internalID: 7471318365151817477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 116ac6f0dcc524e4ea25820bbf16977b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Attack_up_0: 2503465063974667770
+      Attack_up_1: -3034914253505474368
+      Attack_up_2: 8728460053748753988
+      Attack_up_3: 6969666550889402520
+      Attack_up_4: 1509059615038608861
+      Attack_up_5: -7382679662731211625
+      Attack_up_6: 7592601365657086794
+      Attack_up_7: -8479706757292568379
+      Attack_up_8: -6798309504129537569
+      Attack_up_9: 7471318365151817477
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
